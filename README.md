@@ -53,6 +53,12 @@ Issues bitte über GitHub melden:
 [Neues Issue](https://github.com/rosch100/MLP-Versicherungen-MoneyMoney/issues/new/choose).
 Keine MoneyMoney-Logdateien anhängen — Details stehen im Bug-Formular.
 
+## Buy me a coffee
+
+Gefällt dir diese Erweiterung? Dann lade mich gerne auf einen Kaffee ein! ☕ Deine Unterstützung hilft mir dabei, weiter an coolen Features zu arbeiten.
+
+[![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=rosch100&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/rosch100)
+
 ## Lizenz
 
 MIT — siehe [LICENSE](LICENSE).
